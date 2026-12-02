@@ -23,7 +23,7 @@ about 48,000 words, ~1,800 highlighted vocabulary items, 4 true/false questions 
 - Loanwords already used in English (abbé, vicomte, Monsieur) are read in the English voice.
 
 ## Opening and sharing
-**Online:** https://dwang055.github.io/War_and_Peace_English_Chinese_Vol2/War_and_Peace_Vol1_reader.html
+**Online:https://dwang055.github.io/War_and_Peace_English_Chinese_Vol1/War_and_Peace_Vol1_reader.html
 
 Offline: download this repository (Code → Download ZIP) and open the HTML file. Keep it next to the
 `audio/` folder. Some browsers block audio from local files —
