@@ -23,16 +23,11 @@ about 48,000 words, ~1,800 highlighted vocabulary items, 4 true/false questions 
 - Loanwords already used in English (abbé, vicomte, Monsieur) are read in the English voice.
 
 ## Opening and sharing
-**Online:** https://YOUR-USERNAME.github.io/war-and-peace-reader-vol1/ (replace YOUR-USERNAME with your GitHub name)
+**Online:** https://dwang055.github.io/War_and_Peace_English_Chinese_Vol2/War_and_Peace_Vol1_reader.html)
 
 Offline: download this repository (Code → Download ZIP) and open the HTML file. Keep it next to the
 `audio/` folder. Some browsers block audio from local files —
 if so, serve the folder over http (e.g. `python3 -m http.server` inside it).
-
-## Editing
-Load `War_and_Peace_Vol1_project.json` in `~/Claude/Bilingual_Book_Creator_No_Print.html`, or edit
-`work/sections/*.json` and rebuild:
-`node ~/.claude/skills/bilingual-reader/scripts/build.js "work"` (run inside this folder).
 
 ## Copyright
 Text: Leo Tolstoy, translated by Louise and Aylmer Maude (1922–23), from Project Gutenberg #2600 —
